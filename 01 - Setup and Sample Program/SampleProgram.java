@@ -5,7 +5,7 @@
 
 class SampleProgram {
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        System.out.println("Hello World!"); // printing statement
     }
 }
 
@@ -14,3 +14,9 @@ class SampleProgram {
 // void     -- non return type
 // main     -- method name
 // String[] -- can give multiple String inputs
+// args     -- variable name    
+
+// SampleProgram  -- user defined class
+// String, System -- predefined classes of java.lang package (automatically imported)
+// out            -- static variable of System class (PrintStream object)
+// println        -- method of PrintStream class (prints with a new line)
