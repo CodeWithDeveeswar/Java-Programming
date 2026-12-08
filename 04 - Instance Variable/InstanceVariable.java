@@ -5,8 +5,9 @@ public class InstanceVariable {
     int b;       // instance variable (int default value is 0)
     
     public static void main(String[] args) {
-        InstanceVariable obj = new InstanceVariable();
-
+        InstanceVariable obj = new InstanceVariable(); 
+        
+        // Access instance variable using object reference
         System.out.println(obj.a);
         System.out.println(obj.b);
     }
