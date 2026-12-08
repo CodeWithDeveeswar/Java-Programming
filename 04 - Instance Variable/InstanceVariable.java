@@ -2,7 +2,7 @@
 
 public class InstanceVariable {
     int a = 100; // instance variable
-    int b;
+    int b;       // instance variable (int default value is 0)
     
     public static void main(String[] args) {
         InstanceVariable obj = new InstanceVariable();
