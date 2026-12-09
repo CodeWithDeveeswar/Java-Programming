@@ -8,7 +8,7 @@ public class InstanceVsStatic {
         // creating first object
         InstanceVsStatic obj = new InstanceVsStatic();
 
-        System.out.println("Instance Variable: " + obj.var1);
+        System.out.println("Instance Variable: " + obj.var1); 
         System.out.println("Static Variable: " + var2);
 
         // modifying variables
@@ -22,6 +22,7 @@ public class InstanceVsStatic {
         InstanceVsStatic obj1 = new InstanceVsStatic();
 
         System.out.println("Instance Variable: " + obj1.var1);
-        System.out.println("Static Variable: " + obj1.var2);
+        // System.out.println("Static Variable: " + obj1.var2);
+        System.out.println("Static Variable: " + InstanceVsStatic.var2);
     }
 }
