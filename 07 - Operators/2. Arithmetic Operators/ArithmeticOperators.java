@@ -1,24 +1,23 @@
-// 7. Operators -> Arithmetic Operator
+// 7. Operators -> Arithmetic Operators
 
-public class ArithmeticOperator {
+public class ArithmeticOperators {
     public static void main(String[] args) {
         // Arithmetic Operators
 
         // 1. Addition Operator (+)
-        //      -> Adds two operands.
+        //     -> Adds two values.
 
         // 2. Subtraction Operator (-)
-        //      -> Subtracts the second operand from the first operand.
+        //     -> Subtracts the second value from the first value.
 
         // 3. Multiplication Operator (*)
-        //      -> Multiplies two operands.
+        //     -> Multiplies two values.
 
         // 4. Division Operator (/)
-        //      -> Divides the first operand by the second operand.
-        //      -> When both operands are integers, the decimal part is removed.
+        //     -> Divides the first value by the second value.
 
         // 5. Modulus Operator (%)
-        //      -> Returns the remainder after division.
+        //     -> Returns the remainder after division.
 
         int num1 = 10;
         int num2 = 20;
