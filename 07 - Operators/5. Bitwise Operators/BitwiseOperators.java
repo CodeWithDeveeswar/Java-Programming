@@ -16,7 +16,7 @@ public class BitwiseOperators {
         // 4. Bitwise NOT Operator (~)
         //     -> Reverses all bits (0 becomes 1 and 1 becomes 0).
 
-        // Bitwise Operators with Boolean Conditions
+        // Bitwise Operators (& and |) with Boolean Conditions
         //     -> Both conditions are evaluated (no short-circuit evaluation).
 
         int a = 4; 
@@ -55,6 +55,9 @@ public class BitwiseOperators {
 //      0001  (1)
 
 // 4. Bitwise NOT (~)
+//     4  =  0100
+//    ~4  =  1011  (Inverted bits)
+//    ~4  = -5
 //    Formula: ~a = -(a + 1)
 //             ~4 = -(4 + 1) = -5
 //             ~4 = -5
