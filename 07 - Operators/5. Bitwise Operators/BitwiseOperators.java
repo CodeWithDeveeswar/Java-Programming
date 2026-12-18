@@ -16,7 +16,7 @@ public class BitwiseOperators {
         // 4. Bitwise NOT Operator (~)
         //     -> Reverses all bits (0 becomes 1 and 1 becomes 0).
 
-        // Bitwise Operators (& and |) with Boolean Conditions
+        // Bitwise AND (&) and OR (|) with Boolean Conditions
         //     -> Both conditions are evaluated (no short-circuit evaluation).
 
         int a = 4; 
