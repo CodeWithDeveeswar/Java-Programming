@@ -55,6 +55,6 @@ public class BitwiseOperators {
 //      0001  (1)
 
 // 4. Bitwise NOT (~)
-//    ~a = -(a + 1)
-//    ~4 = -(4 + 1) = -5
-//    ~4 = -5
+//    Formula: ~a = -(a + 1)
+//             ~4 = -(4 + 1) = -5
+//             ~4 = -5
