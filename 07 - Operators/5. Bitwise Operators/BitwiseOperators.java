@@ -16,13 +16,23 @@ public class BitwiseOperators {
         // 4. Bitwise NOT Operator (~)
         //     -> Reverses all bits (0 becomes 1 and 1 becomes 0).
 
-        int a = 4; // 0100
-        int b = 5; // 0101
+        // Bitwise Operators with Boolean Conditions
+        //     -> Both conditions are evaluated (no short-circuit evaluation).
+
+        int a = 4; 
+        int b = 5; 
+        int c = 6;
 
         System.out.println(a & b); // 4
         System.out.println(a | b); // 5
         System.out.println(a ^ b); // 1
         System.out.println(~a);    // -5
+
+        System.out.println(a > b & b < ++c); // false (Second condition is evaluated)
+        System.out.println(c);               // 7 
+
+        System.out.println(a < b | b < ++c); // true (Second condition is evaluated)
+        System.out.println(c);               // 8 
     }
 }
 
