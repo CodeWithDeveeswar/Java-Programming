@@ -59,7 +59,7 @@ public class AssignmentOperators {
         byte b = 10;
         byte c = 10;
 
-        b++;    // b + 1 = 11
+        b++;    // b = 10 + 1 = 11
         System.out.println(b); 
 
         c += 1; // c = 10 + 1 = 11
