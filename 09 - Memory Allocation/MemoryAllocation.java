@@ -38,6 +38,8 @@ public class MemoryAllocation {
 
     // 5. Native Method Stack
     //     -> Used to execute native methods written in languages like C and C++.
+    //     -> Native methods are methods implemented in languages other than Java.
+    //     -> Java uses JNI (Java Native Interface) to interact with native methods.
 
     // ---------------------------------------------------------------------------------------------
 
