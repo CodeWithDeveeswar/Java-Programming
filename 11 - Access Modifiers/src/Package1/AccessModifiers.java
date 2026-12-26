@@ -5,7 +5,8 @@ package Package1;
 public class AccessModifiers {
     // Access Modifiers
     
-    //  -> To specify the visibility of classes, variables, methods and constructors.
+    //  -> Access modifiers are used to specify the visibility (accessibility)
+    //     of classes, variables, methods, and constructors.
     
     // Types of Access Modifiers
 
