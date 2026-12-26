@@ -1,13 +1,13 @@
 // 8. Methods -> User Defined Methods
 
-public class UserDefinedMethods {
+public class User_Defined_Methods {
     // User Defined Methods
 
     // -> User-defined methods are methods created by the programmer.
     // -> We can call these methods whenever required in the program.
     // -> They help in code reusability and reduce code duplication.
 
-    // Method Characteristics (Types of User-Defined Methods)
+    // Method Characteristics or Types of User-Defined Methods
     
     // 1. Non-Return Type Without Argument
     //     -> Does not return any value and does not accept any arguments.
@@ -42,7 +42,7 @@ public class UserDefinedMethods {
 
     // 3. Return Type With Argument
     public static String hello(String s){
-        UserDefinedMethods obj1 = new UserDefinedMethods();
+        User_Defined_Methods obj1 = new User_Defined_Methods();
 
         System.out.println("Static Method: " + obj1.id + " " + name);
 
@@ -55,7 +55,7 @@ public class UserDefinedMethods {
     } 
 
     public static void main(String[] args) {
-        UserDefinedMethods obj = new UserDefinedMethods();
+        User_Defined_Methods obj = new User_Defined_Methods();
 
         // Calling Non-Return Type Without Argument
         obj.add();

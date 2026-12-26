@@ -1,6 +1,6 @@
 // 8. Methods -> Predefined Methods
 
-public class PredefinedMethods {
+public class Pre_Defined_Methods {
     // Predefined Methods
 
     //  -> Predefined methods are already defined in Java libraries.
