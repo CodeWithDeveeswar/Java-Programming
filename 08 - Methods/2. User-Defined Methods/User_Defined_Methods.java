@@ -7,7 +7,7 @@ public class User_Defined_Methods {
     // -> We can call these methods whenever required in the program.
     // -> They help in code reusability and reduce code duplication.
 
-    // Method Characteristics or Types of User-Defined Methods
+    // Method Characteristics (Types of User-Defined Methods)
     
     // 1. Non-Return Type Without Argument
     //     -> Does not return any value and does not accept any arguments.
