@@ -12,24 +12,24 @@ public class AccessModifiers {
 
     // 1. Public Access Modifier (public)
     //     -> Accessible from anywhere.
-    
+
     // 2. Protected Access Modifier (protected)
-    //     -> Accessible within the same package and outside package through inheritance.
-    
+    //     -> Accessible within the same package and outside the package through inheritance.
+
     // 3. Default Access Modifier (No Keyword)
     //     -> Accessible only within the same package.
-    
+
     // 4. Private Access Modifier (private)
     //     -> Accessible only within the same class.
     
-    // Access Modifier  | Same Class | Same Package | Other Package Subclass | Other Package Non-Subclass
-    // -----------------|------------|--------------|------------------------|-----------------------------
-    // public           | Yes        | Yes          | Yes                    | Yes
-    // protected        | Yes        | Yes          | Yes                    | No
-    // default          | Yes        | Yes          | No                     | No
-    // private          | Yes        | No           | No                     | No
+    // Access Modifier | Within Class | Within Package | Other Package Subclass | Other Package Non-Subclass
+    // ----------------|--------------|----------------|------------------------|----------------------------
+    // public          | Yes          | Yes            | Yes                    | Yes
+    // protected       | Yes          | Yes            | Yes                    | No
+    // default         | Yes          | Yes            | No                     | No
+    // private         | Yes          | No             | No                     | No
     
-    // ----------------------------------------------------------------------------------------------------
+    // ------------------------------------------------------------------------------------------------------
 
     // Variables with different access modifiers
 
