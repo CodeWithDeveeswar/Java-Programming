@@ -2,7 +2,6 @@
 
 public class DataTypes {
     public static void main(String[] args) {
-
         // 1. PRIMITIVE DATA TYPES
 
         // byte: Stores whole numbers from -128 to 127 (1 byte)
@@ -29,23 +28,24 @@ public class DataTypes {
         // boolean: Stores only true or false values (1 bit)
         boolean myBoolean = true;
 
+        // -----------------------------------------------------------------------------------
 
         // 2. NON-PRIMITIVE DATA TYPES
 
         // String: Stores a sequence of characters inside double quotes
         String myText = "Hello Java!";
 
+        // -----------------------------------------------------------------------------------
 
-        // Printing all variables to the console
-        System.out.println("Byte value: " + myByte);
-        System.out.println("Short value: " + myShort);
-        System.out.println("Integer value: " + myInt);
-        System.out.println("Long value: " + myLong);
-        System.out.println("Float value: " + myFloat);
-        System.out.println("Double value: " + myDouble);
-        System.out.println("Character value: " + myChar);
-        System.out.println("Boolean value: " + myBoolean);
-        System.out.println("String value: " + myText);
+        System.out.println("Byte value: " + myByte);       // 100
+        System.out.println("Short value: " + myShort);     // 5000
+        System.out.println("Integer value: " + myInt);     // 100000
+        System.out.println("Long value: " + myLong);       // 15000000000
+        System.out.println("Float value: " + myFloat);     // 5.75
+        System.out.println("Double value: " + myDouble);   // 19.99
+        System.out.println("Character value: " + myChar);  // A
+        System.out.println("Boolean value: " + myBoolean); // true
+        System.out.println("String value: " + myText);     // Hello Java!
     }
 }
 
