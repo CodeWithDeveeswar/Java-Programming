@@ -1,6 +1,6 @@
 // 10. Packages -> Built-In Packages
 
-import java.util.Date; 
+import java.util.Date; // Import Date class from java.util package
 
 public class Built_In_Packages {
     // Built-In Packages
