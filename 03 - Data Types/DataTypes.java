@@ -17,10 +17,10 @@ public class DataTypes {
         long myLong = 15000000000L;
 
         // float: Stores fractional numbers up to 6-7 decimal digits, ends with 'f' (4 bytes)
-        float myFloat = 5.75f;
+        float myFloat = 4.1234567890f;
 
-        // double: Stores fractional numbers up to 15 decimal digits (8 bytes)
-        double myDouble = 19.99;
+        // double: Stores fractional numbers up to 15-16 decimal digits (8 bytes)
+        double myDouble = 46.1234567890123456789;
 
         // char: Stores a single character/letter inside single quotes (2 bytes)
         char myChar = 'A';
@@ -41,8 +41,8 @@ public class DataTypes {
         System.out.println("Short value: " + myShort);     // 5000
         System.out.println("Integer value: " + myInt);     // 100000
         System.out.println("Long value: " + myLong);       // 15000000000
-        System.out.println("Float value: " + myFloat);     // 5.75
-        System.out.println("Double value: " + myDouble);   // 19.99
+        System.out.println("Float value: " + myFloat);     // 4.1234565
+        System.out.println("Double value: " + myDouble);   // 46.123456789012344
         System.out.println("Character value: " + myChar);  // A
         System.out.println("Boolean value: " + myBoolean); // true
         System.out.println("String value: " + myText);     // Hello Java!
