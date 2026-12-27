@@ -12,14 +12,14 @@ public class LocalVariable {
         LocalVariable obj = new LocalVariable(); 
         
         // access instance variable using object reference
-        System.out.println(obj.a);
-        System.out.println(obj.b);
+        System.out.println(obj.a); // 100
+        System.out.println(obj.b); // 0
 
         // access static variable using class name
-        System.out.println(LocalVariable.name);
-        System.out.println(LocalVariable.s);
+        System.out.println(LocalVariable.name); // Java 
+        System.out.println(LocalVariable.s);    // null
 
         float c = 10.5f;  // local variable
-        System.out.println(c);
+        System.out.println(c); // 10.5
     }
 }
