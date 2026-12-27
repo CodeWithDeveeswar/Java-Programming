@@ -9,7 +9,7 @@ public class InstanceVariable {
         InstanceVariable obj = new InstanceVariable(); 
         
         // access instance variable using object reference
-        System.out.println(obj.a);
-        System.out.println(obj.b);
+        System.out.println(obj.a); // 100
+        System.out.println(obj.b); // 0
     }
 }
