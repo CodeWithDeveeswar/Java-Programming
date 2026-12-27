@@ -12,11 +12,11 @@ public class StaticVariable {
         StaticVariable obj = new StaticVariable(); 
         
         // access instance variable using object reference
-        System.out.println(obj.a);
-        System.out.println(obj.b);
+        System.out.println(obj.a); // 100
+        System.out.println(obj.b); // 0
 
         // access static variable using class name
-        System.out.println(StaticVariable.name);
-        System.out.println(StaticVariable.s);
+        System.out.println(StaticVariable.name); // Java
+        System.out.println(StaticVariable.s);    // null
     }
 }

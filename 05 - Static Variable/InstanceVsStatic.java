@@ -8,20 +8,20 @@ public class InstanceVsStatic {
         // creating first object
         InstanceVsStatic obj = new InstanceVsStatic();
 
-        System.out.println("Instance Variable: " + obj.var1); 
-        System.out.println("Static Variable: " + var2);
+        System.out.println("Instance Variable: " + obj.var1); // 1000
+        System.out.println("Static Variable: " + var2);       // 2000
 
         // modifying variables
         obj.var1 = 111;
         var2 = 222;
 
-        System.out.println("Instance Variable: " + obj.var1);
-        System.out.println("Static Variable: " + var2);
+        System.out.println("Instance Variable: " + obj.var1); // 111
+        System.out.println("Static Variable: " + var2);       // 222
 
         // creating second object
         InstanceVsStatic obj1 = new InstanceVsStatic();
 
-        System.out.println("Instance Variable: " + obj1.var1);
-        System.out.println("Static Variable: " + obj1.var2);
+        System.out.println("Instance Variable: " + obj1.var1);  // 1000
+        // System.out.println("Static Variable: " + obj1.var2); // 222
     }
 }
