@@ -22,6 +22,6 @@ public class InstanceVsStatic {
         InstanceVsStatic obj1 = new InstanceVsStatic();
 
         System.out.println("Instance Variable: " + obj1.var1);
-        // System.out.println("Static Variable: " + obj1.var2);
+        System.out.println("Static Variable: " + obj1.var2);
     }
 }
