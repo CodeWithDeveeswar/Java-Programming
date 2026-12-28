@@ -19,8 +19,8 @@ public class DataTypes {
     // --------------------------------------------------------------------------------
 
     // I. PRIMITIVE DATA TYPES
-    //     -> Primitive data types are predefined data types.
-    //     -> Their sizes are fixed except boolean.
+    
+    //     -> Primitive data types have fixed sizes except boolean.
 
     // A. Integer Data Types 
     //     -> Integer data types are signed data types.
@@ -73,17 +73,17 @@ public class DataTypes {
     //    8. boolean
     //        -> Stores only true or false values.
     //        -> Default value: false.
-    //        -> Size: JVM-dependent.
+    //        -> Size: JVM-dependent (1 bit logically; commonly 1 byte in memory).
     
     // --------------------------------------------------------------------------------
 
     // II. NON-PRIMITIVE DATA TYPES
-    //     -> Non-primitive data types store references to objects.
-    //     -> Their size is not fixed.
 
-    //     1. String
-    //         -> Stores a sequence of characters inside double quotes.
-    //         -> Default value: null.
+    //      -> Non-primitive data types do not have fixed sizes.
+
+    // 1. String
+    //     -> Stores a sequence of characters inside double quotes.
+    //     -> Default value: null.
 
     // --------------------------------------------------------------------------------
 
