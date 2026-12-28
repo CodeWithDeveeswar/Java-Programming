@@ -1,41 +1,115 @@
 // 3. Data Types
 
 public class DataTypes {
+    // Data Types
+
+    //  -> Data types specify the size and type of the value a variable can store.
+    
+    // Types of Data Types
+    
+    // I. Primitive Data Types
+    
+    //     1. Integer Data Types        -> byte, short, int, long 
+    //     2. Floating-Point Data Types -> float, double
+    //     3. Character Data Type       -> char
+    //     4. Boolean Data Type         -> boolean
+    
+    // II. Non-Primitive Data Types     -> String, Array, Class, Interface, Object
+    
+    // --------------------------------------------------------------------------------
+
+    // I. PRIMITIVE DATA TYPES
+    //     -> Primitive data types are predefined data types.
+    //     -> Their sizes are fixed except boolean.
+
+    // A. Integer Data Types 
+    //     -> Integer data types are signed data types.
+    //     -> They can store both positive and negative whole numbers.
+
+    //    1. byte
+    //        -> Stores whole numbers from -128 to 127.
+    //        -> Default value: 0.
+    //        -> Size: 1 byte (8 bits).
+
+    //    2. short
+    //        -> Stores whole numbers from -32,768 to 32,767.
+    //        -> Default value: 0.
+    //        -> Size: 2 bytes (16 bits).
+
+    //    3. int
+    //        -> Stores standard whole numbers from -2^31 to 2^31 - 1.
+    //        -> Default value: 0.
+    //        -> Size: 4 bytes (32 bits).
+
+    //    4. long
+    //        -> Stores very large whole numbers from -2^63 to 2^63 - 1.
+    //        -> Must end with 'L' or 'l'.
+    //        -> Default value: 0L.
+    //        -> Size: 8 bytes (64 bits).
+
+    // B. Floating-Point Data Types
+
+    //    5. float
+    //        -> Stores floating-point numbers up to 6-7 significant decimal digits.
+    //        -> Must end with 'f' or 'F'.
+    //        -> Default value: 0.0f.
+    //        -> Size: 4 bytes (32 bits).
+
+    //    6. double
+    //        -> Stores floating-point numbers up to 15-16 significant decimal digits.
+    //        -> Default data type for decimal literals.
+    //        -> Default value: 0.0d.
+    //        -> Size: 8 bytes (64 bits).
+    
+    // C. Character Data Type
+    
+    //    7. char
+    //        -> Stores a single character/letter inside single quotes.
+    //        -> Default value: '\u0000' (Null character).
+    //        -> Size: 2 bytes (16 bits).
+    
+    // D. Boolean Data Type
+    
+    //    8. boolean
+    //        -> Stores only true or false values.
+    //        -> Default value: false.
+    //        -> Size: JVM-dependent.
+    
+    // --------------------------------------------------------------------------------
+
+    // II. NON-PRIMITIVE DATA TYPES
+    //     -> Non-primitive data types store references to objects.
+    //     -> Their size is not fixed.
+
+    //     1. String
+    //         -> Stores a sequence of characters inside double quotes.
+    //         -> Default value: null.
+
+    // --------------------------------------------------------------------------------
+
     public static void main(String[] args) {
-        // 1. PRIMITIVE DATA TYPES
+        // I. Primitive Data Types
 
-        // byte: Stores whole numbers from -128 to 127 (1 byte)
+        // Integer Data Types
         byte myByte = 100;
-
-        // short: Stores whole numbers from -32,768 to 32,767 (2 bytes)
         short myShort = 5000;
-
-        // int: Stores standard whole numbers (4 bytes)
         int myInt = 100000;
-
-        // long: Stores very large whole numbers, ends with 'L' (8 bytes)
         long myLong = 15000000000L;
 
-        // float: Stores fractional numbers up to 6-7 decimal digits, ends with 'f' (4 bytes)
+        // Floating-Point Data Types
         float myFloat = 4.1234567890f;
-
-        // double: Stores fractional numbers up to 15-16 decimal digits (8 bytes)
         double myDouble = 46.1234567890123456789;
 
-        // char: Stores a single character/letter inside single quotes (2 bytes)
+        // Character Data Type
         char myChar = 'A';
 
-        // boolean: Stores only true or false values (1 bit)
+        // Boolean Data Type
         boolean myBoolean = true;
 
-        // -----------------------------------------------------------------------------------
+        // II. Non-Primitive Data Type
 
-        // 2. NON-PRIMITIVE DATA TYPES
-
-        // String: Stores a sequence of characters inside double quotes
+        // String Data Type
         String myText = "Hello Java!";
-
-        // -----------------------------------------------------------------------------------
 
         System.out.println("Byte value: " + myByte);       // 100
         System.out.println("Short value: " + myShort);     // 5000
@@ -48,6 +122,8 @@ public class DataTypes {
         System.out.println("String value: " + myText);     // Hello Java!
     }
 }
+
+// --------------------------------------------------------------------------------
 
 // Calculate the range of signed data types (byte, short, int, long)
 
