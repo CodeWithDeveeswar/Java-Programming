@@ -13,6 +13,7 @@ public class ClassAndObject {
 
 // Student       --> Class
 // new Student() --> Object creation
+// Student()     --> Default Constructor
 // new           --> Keyword (memory allocation)
 // s             --> Reference variable (stores object reference)
 // s.name        --> Accessing the object's variable (name)
