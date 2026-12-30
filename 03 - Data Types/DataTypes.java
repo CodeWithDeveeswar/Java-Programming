@@ -20,7 +20,7 @@ public class DataTypes {
 
     // I. PRIMITIVE DATA TYPES
     
-    //     -> Primitive data types have fixed sizes except boolean.
+    //     -> Primitive data types have fixed sizes.
 
     // A. Integer Data Types 
     //     -> Integer data types are signed data types.
