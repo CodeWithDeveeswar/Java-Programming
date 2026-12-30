@@ -10,13 +10,13 @@ public class SampleProgram {
 }
 
 // public   -- access modifier
-// static   -- keyword (memory allocation while loading)
-// void     -- non return type
-// main     -- method name
-// String[] -- can give multiple String inputs
-// args     -- variable name    
+// static   -- keyword (memory allocated during class loading)
+// void     -- non-return type
+// main     -- method name 
+// String[] -- array of String inputs
+// args     -- variable name that stores command-line arguments
 
-// SampleProgram  -- user defined class
-// String, System -- predefined classes of java.lang package (automatically imported)
-// out            -- static reference variable of System class (PrintStream object)
+// SampleProgram  -- user-defined class
+// String, System -- predefined classes of java.lang package (auto-imported)
+// out            -- static variable of System class (PrintStream object)
 // println        -- method of PrintStream class (prints with a new line)
