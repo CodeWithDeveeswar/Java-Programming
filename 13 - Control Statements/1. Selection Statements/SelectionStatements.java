@@ -1,9 +1,17 @@
 // 13. Control Statements -> Selection Statements
 
 public class SelectionStatements {
+    // Selection Statements
+
+    // 1. if statement
+    // 2. if-else statement
+    // 3. if-else-if ladder statement
+    // 4. nested if statement
+    // 5. switch statement
+    
     public static void main(String[] args) {
         // 1. if statement
-
+        
         int mark = 60;
 
         if (mark >= 45) {
