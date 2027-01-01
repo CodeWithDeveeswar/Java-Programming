@@ -3,20 +3,43 @@
 public class SelectionStatements {
     // Selection Statements
 
+    //  -> Selection statements are decision-making statements
+    //     used to execute different blocks of code based on specified conditions.
+
     // 1. if statement
+    //     -> Executes a block of code only when the condition is true.
+
     // 2. if-else statement
+    //     -> Executes the if block when the condition is true.
+    //     -> Otherwise, executes the else block.
+
     // 3. if-else-if ladder statement
+    //     -> Checks multiple conditions one by one.
+    //     -> Executes the block of the first true condition.
+
     // 4. nested if statement
+    //     -> An if statement inside another if statement.
+    //     -> The inner if condition is checked only when the outer if condition is true.
+
     // 5. switch statement
+    //     -> Used to execute one block of code based on matching case values.
+    //     -> Executes the default block if no case matches.
+    //     -> break is used to terminate the switch block.
     
+    // -----------------------------------------------------------------------------------
+
     public static void main(String[] args) {
         // 1. if statement
-        
+
         int mark = 60;
 
         if (mark >= 45) {
             System.out.println("Pass");
         }
+
+        System.out.println();
+
+        // -------------------------------------------------------------------------------
 
         // 2. if-else statement
 
@@ -28,6 +51,10 @@ public class SelectionStatements {
         else {
             System.out.println("Fail");
         }
+
+        System.out.println();
+
+        // -------------------------------------------------------------------------------
 
         // 3. if-else-if ladder statement
 
@@ -48,6 +75,10 @@ public class SelectionStatements {
         else {
             System.out.println("Fail");
         }
+
+        System.out.println();
+
+        // -------------------------------------------------------------------------------
 
         // 4. nested if statement
         
@@ -75,7 +106,11 @@ public class SelectionStatements {
         else {
             System.out.println("First round not selected");
         }
-        
+
+        System.out.println();
+    
+        // -------------------------------------------------------------------------------
+
         // 5. switch statement
 
         byte num = 5;

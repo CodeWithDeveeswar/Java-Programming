@@ -1,68 +1,39 @@
 // 13. Control Statements -> Jumping Statements
 
 public class JumpingStatements {
+    // Jumping Statements
+
+    //  -> Jumping statements are used to transfer control
+    //     from one part of the program to another.
+
+    // 1. break statement
+    //     -> Terminates the loop or switch statement.
+
+    // 2. continue statement
+    //     -> Skips the current iteration and moves to the next iteration of the loop.
+
+    // --------------------------------------------------------------------------------
+
     public static void main(String[] args) {
-        // break using for loop
+        // 1. break statement
         
         for (int i = 1; i <= 10; i++) {
-            
             if (i == 5) {
-                break;
+                break; 
             }
-            
-            System.out.println(i);
+            System.out.print(i + " ");
         }
-        
-        System.out.println(); 
-        
-        // --------------------------------------------
+        System.out.println("\n");
 
-        // break using while loop
-        
-        int i = 1;
-        
-        while (i <= 10) {
-            
-            if (i == 5) {
-                break;
-            }
-            
-            System.out.println(i);
-            i++;
-        }
-        
-        System.out.println(); 
-        
-        // --------------------------------------------
+        // ----------------------------------------------------------------------------
 
-        // continue using for loop
+        // 2. continue statement
 
         for (int j = 1; j <= 10; j++) {
-
             if (j == 5) {
-                continue;
+                continue; 
             }
-
-            System.out.println(j);
-        }
-
-        System.out.println(); 
-
-        // --------------------------------------------
-
-        // continue using while loop
-
-        int k = 1;
-
-        while (k <= 10) {
-
-            if (k == 5) {
-                k++;
-                continue;
-            }
-
-            System.out.println(k);
-            k++;
+            System.out.print(j + " ");
         }
     }
 }

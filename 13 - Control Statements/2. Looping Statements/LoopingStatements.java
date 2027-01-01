@@ -5,13 +5,30 @@ import java.util.Scanner;
 public class LoopingStatements {
     // Looping Statements
 
+    //  -> Looping statements are used to execute a block of code repeatedly
+    //     based on specified conditions.
+
     // 1. for loop
+    //     -> Used to execute a block of code repeatedly for a specified number of times.
+
     // 2. while loop
+    //     -> Executes a block of code repeatedly as long as the condition is true.
+    //     -> Entry-controlled loop.
+
     // 3. do-while loop
+    //     -> Executes the block of code at least once before checking the condition.
+    //     -> Exit-controlled loop.
+
     // 4. for-each loop
+    //     -> Used to iterate through elements of an array or collection.
+    //     -> Also known as enhanced for loop.
+
+    // -----------------------------------------------------------------------------------
 
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
+
+        // -------------------------------------------------------------------------------
 
         // 1. for loop
 
@@ -21,6 +38,8 @@ public class LoopingStatements {
 
             System.out.println("Hello " + name);
         }
+    
+        // -------------------------------------------------------------------------------
 
         // 2. while loop
 
@@ -34,6 +53,8 @@ public class LoopingStatements {
 
             i++;
         }
+
+        // -------------------------------------------------------------------------------
 
         // 3. do-while loop
 
@@ -52,6 +73,8 @@ public class LoopingStatements {
 
         System.out.println("PIN verified, access granted\n");
 
+        // -------------------------------------------------------------------------------
+
         // 4. for-each loop
 
         String[] languages = {"Java", "Python", "C++"};
@@ -59,6 +82,8 @@ public class LoopingStatements {
         for (String lang : languages) {
             System.out.println(lang);
         }
+
+        // -------------------------------------------------------------------------------
 
         sc.close();
     }
