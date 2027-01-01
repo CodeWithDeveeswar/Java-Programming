@@ -12,6 +12,10 @@ public class JumpingStatements {
     // 2. continue statement
     //     -> Skips the current iteration and moves to the next iteration of the loop.
 
+    // 3. return statement
+    //     -> Terminates the execution of the current method.
+    //     -> Can also return a value to the calling method.
+
     // --------------------------------------------------------------------------------
 
     public static void main(String[] args) {
